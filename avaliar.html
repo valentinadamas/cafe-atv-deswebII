@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style-avaliar.css">
+    <title>Avaliar Café</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="cabecalho">
+    <div class="cabecalho-container">
+        <div class="logo-wrapper">
+            <img class="logo" src="src/logo.png" alt="Logo">
+        </div>
+
+        <nav class="menu">
+            <ul class="lista-menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="avaliar.html" class="ativo">Avaliar</a></li>
+                <li><a href="ranking.html">Ranking</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <main class="pagina-avaliar">
+
+<section class="cafes">
+        <h2 class="titulo-pagina">
+        <span class="icone-titulo"></span> Cafés Participantes
+    </h2>
+
+    <section class="pagina-cafes">
+
+        <div class="cafe">
+            <div class="cafe-esquerda">
+                <div class="grao-container">
+                    <img class="grao-img" src="src/grao-cafe.png" alt="Grão de café">
+                </div>
+                <div class="cafe-textos">
+                    <h3>Bourbon Amarelo</h3>
+                    <p>Origem: Minas Gerais</p>
+                </div>
+            </div>
+            <a href="avaliar.html" class="botao-avaliar">Avaliar</a>
+        </div>
+
+        <div class="cafe">
+            <div class="cafe-esquerda">
+                <div class="grao-container">
+                    <img class="grao-img" src="src/grao-cafe.png" alt="Grão de café">
+                </div>
+                <div class="cafe-textos">
+                    <h3>Catuaí Vermelho</h3>
+                    <p>Origem: Paraná</p>
+                </div>
+            </div>
+            <a href="avaliar.html" class="botao-avaliar">Avaliar</a>
+        </div>
+
+        <div class="cafe">
+            <div class="cafe-esquerda">
+                <div class="grao-container">
+                    <img class="grao-img" src="src/grao-cafe.png" alt="Grão de café">
+                </div>
+                <div class="cafe-textos">
+                    <h3>Arara</h3>
+                    <p>Origem: Espírito Santo</p>
+                </div>
+            </div>
+            <a href="avaliar.html" class="botao-avaliar">Avaliar</a>
+        </div>
+
+        <div class="cafe">
+            <div class="cafe-esquerda">
+                <div class="grao-container">
+                    <img class="grao-img" src="src/grao-cafe.png" alt="Grão de café">
+                </div>
+                <div class="cafe-textos">
+                    <h3>Mundo Novo</h3>
+                    <p>Origem: Bahia</p>
+                </div>
+            </div>
+            <a href="avaliar.html" class="botao-avaliar">Avaliar</a>
+        </div>
+
+    </section>
+
+        <section class="formulario">
+
+            <h2 class="titulo-formulario">
+                Nova Avaliação
+            </h2>
+
+            <div class="campo-grupo campo-largo">
+                <label for="cafe">Café</label>
+                <div class="select-wrapper">
+                    <select id="cafe">
+                        <option>Bourbon Amarelo</option>
+                        <option>Catuaí Vermelho</option>
+                        <option>Arara</option>
+                        <option>Mundo Novo</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="grid-atributos">
+                
+                <div class="campo-grupo">
+                    <label>Aroma</label>
+                    <input type="number" min="0" max="10" placeholder="8">
+                </div>
+
+                <div class="campo-grupo">
+                    <label>Doçura</label>
+                    <input type="number" min="0" max="10" placeholder="9">
+                </div>
+
+                <div class="campo-grupo">
+                    <label>Acidez</label>
+                    <input type="number" min="0" max="10" placeholder="7">
+                </div>
+
+                <div class="campo-grupo">
+                    <label>Corpo</label>
+                    <input type="number" min="0" max="10" placeholder="8">
+                </div>
+
+                <div class="campo-grupo">
+                    <label>Finalização</label>
+                    <input type="number" min="0" max="10" placeholder="9">
+                </div>
+
+                <div class="campo-grupo box-media-container">
+                    <div class="box-media">
+                        <span class="media-label">Média Atual</span>
+                        <span class="media-valor">8.2</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="botao-salvar">
+                <span class="icone-salvar">💾</span> Salvar Avaliação
+            </button>
+
+        </section>
+
+        <section class="metodologia">
+            <h2>Metodologia</h2>
+            <p>Citérios da metodologia SCA. Os critérios são avaliados de 0 a 10.</p>
+            <ul>
+                <li>Aroma</li>
+                <li>Doçura</li>
+                <li>Acidez</li>
+                <li>Corpo</li>
+                <li>Finalização</li>
+            </ul>
+        </section>
+
+    </main>
+
+</body>
+</html>
